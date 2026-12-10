@@ -1,18 +1,18 @@
- # Hi there, I'm Malak Emad! 👋
+ # Hi there, I'm Malak Emad! 
 
-### 🎓 Computer Science Student & Tech Enthusiast
-
----
-
-### 👩‍💻 About Me
-* 🏛️ I'm a Computer Science student at **Cairo Higher Institute for Engineering, Computer Science and Management (CHI)**.
-* 🌐 Training as a **Full-Stack Developer** to build web applications.
-* 🎨 **UI/UX Design Intern**, focuses on learning user-centered design and interface concepts.
-* ✍️ Active community member and content creator.
+### Computer Science Student & Tech Enthusiast
 
 ---
 
-### 🛠️ Tech Stack & Learning Journey
+###  About Me
+*  I'm a Computer Science student at **Cairo Higher Institute for Engineering, Computer Science and Management (CHI)**.
+*  Training as a **Full-Stack Developer** to build web applications.
+*  **UI/UX Design Intern**, focuses on learning user-centered design and interface concepts.
+*  Active community member and content creator.
+
+---
+
+###  Tech Stack & Learning Journey
 
 | Specialization | Technologies & Tools |
 | :--- | :--- |
@@ -23,7 +23,7 @@
 
 ---
 
-### 📈 GitHub Stats
+###  GitHub Stats
 
 <p align="left">
   <img src="https://github-readme-stats.vercel.app/api?username=Malak-Emad3&show_icons=true&theme=tokyonight&count_private=true" alt="Malak's GitHub Stats" height="160px" />
@@ -32,6 +32,6 @@
 
 ---
 
-### 🤝 Connect with me
-* 💼 **LinkedIn:** [malakemad-cs](https://www.linkedin.com/in/malakemad-cs)
-* 📧 **Email:** m.24030154@gmail.com
+###  Connect with me
+*  **LinkedIn:** [malakemad-cs](https://www.linkedin.com/in/malakemad-cs)
+* **Email:** m.24030154@gmail.com
